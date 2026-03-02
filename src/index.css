@@ -1,0 +1,19 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at 20% 0%, rgba(201, 163, 78, 0.16) 0%, rgba(6, 7, 13, 0) 38%),
+    radial-gradient(circle at 80% 10%, rgba(139, 92, 246, 0.2) 0%, rgba(6, 7, 13, 0) 42%),
+    #06070d;
+}
